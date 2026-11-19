@@ -11,6 +11,7 @@ date: today
 date-format: "MMMM D, YYYY"
 format:
   sd-report-typst: default
+bibliography: references.bib
 knitr:
   opts_chunk: 
     dev: "ragg_png"
