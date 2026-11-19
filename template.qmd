@@ -68,4 +68,4 @@ plot
 
 # Discussion
 
-This section can contain prose, tables, citations, and results. See @fig-example.
+This section can contain prose, tables, citations [@Arsiwala2025-nx], and results. See @fig-example.
