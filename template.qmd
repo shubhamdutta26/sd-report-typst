@@ -7,6 +7,8 @@ author:
     # orcid: 0009-0007-1967-8304
     affiliations:
       - name: NHPRR, UMass Chan Medical School
+abstract: |
+  Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc vel tincidunt interdum, neque sapien vulputate lorem, vitae tincidunt erat magna sit amet ipsum. Integer malesuada, ligula a consequat dignissim, lectus urna facilisis lacus, quis vestibulum erat neque at dolor. Nulla facilisi. Curabitur tincidunt, purus quis consectetur tincidunt, sapien libero sollicitudin augue, vitae posuere arcu erat eget mauris. Suspendisse potenti. Praesent consequat, ipsum sed tincidunt malesuada, lorem neque volutpat justo, eget faucibus lacus mauris vel lectus. Donec feugiat, nunc non tincidunt fermentum, diam sapien ultrices augue, sed consequat libero neque vitae justo. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae. Phasellus vestibulum, mauris vitae posuere tincidunt, lectus sapien feugiat eros, at malesuada neque lorem vitae arcu.
 date: today
 date-format: "MMMM D, YYYY"
 format:
@@ -50,7 +52,9 @@ update_theme(
 )
 ```
 
-This is a reusable scientific report built with Quarto, R, and Typst.
+This is a reusable scientific report built with Quarto, R, and Typst. The antibody was expressed in CHO cells.[^expression]
+
+[^expression]: CHO cells were cultured in a chemically defined medium.
 
 # Results
 
